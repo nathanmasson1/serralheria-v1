@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com a Serralheria em Sumaré para tirar dúvidas e solicitar orçamento de serviços de serralheria em Sumaré - SP.",
+    "image": "/images/servicos-da-serralheria-em-sumare-sp-3.jpg"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Entre em contato",
+    "subtitle": "Você está interessado em saber mais sobre nossos serviços de serralheria em Sumaré e região?",
+    "image": "/images/servicos-da-serralheria-em-sumare-sp-2.jpg",
+    "imageAlt": "Contato Serralheria em Sumaré"
+  },
+  "content": {
+    "paragraphs": [
+      "Seja uma dúvida, sugestão ou interesse em nossos serviços, estamos aqui para ajudar.",
+      "Queremos ouvir você, entre em contato conosco.",
+      "Informe seu nome, bairro e o tipo de serviço de serralheria que você precisa para que possamos oferecer um atendimento adequado e orçamento."
+    ]
+  },
+  "methods": [
+    {
+      "title": "Email",
+      "text": "Fale com a nossa equipe através do nosso email.",
+      "value": "contato@serralheriaemsumare.com.br",
+      "href": "mailto:contato@serralheriaemsumare.com.br",
+      "note": "Faremos o possível para responder dentro de 24h."
+    },
+    {
+      "title": "Telefone",
+      "text": "Ligue ou chame no WhatsApp para solicitar atendimento.",
+      "value": "(19) 99999-9999",
+      "href": "tel:19999999999",
+      "note": "Atendimento para Sumaré e região."
+    },
+    {
+      "title": "WhatsApp",
+      "text": "Envie uma mensagem com detalhes do serviço que precisa.",
+      "value": "Solicitar orçamento",
+      "href": "https://wa.me/55169999999999?text=Ola!%20Quero%20solicitar%20um%20orcamento%20para%20Serralheria.",
+      "note": "Resposta rápida para entender sua necessidade."
+    }
+  ],
+  "imageBlock": {
+    "image": "/images/contato-imageblock-image-1781652407574-esquadrias-instalacao.jpg",
+    "imageAlt": "Atendimento para serviços de serralheria",
+    "caption": "Atendimento direto para instalação e serviços de serralheria.",
+    "googleMapsUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117662.11047990865!2d-47.26102655!3d-22.841674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8bcfd64c3182d%3A0x8e575af90f766b31!2zU3VtYXLDqSwgU1A!5e0!3m2!1spt-BR!2sbr!4v1782166347181!5m2!1spt-BR!2sbr",
+    "googleMapsButtonText": "Ver no Google Maps",
+    "googleMapsButtonUrl": "https://maps.app.goo.gl/FiLNwtZrKFwxGC4Y7"
+  },
+  "cta": {
+    "label": "Central de atendimento",
+    "title": "Para agilizar seu atendimento",
+    "text": "Chame no WhatsApp e envie seu nome, bairro e o tipo de serviço que precisa para avaliarmos a melhor solução.",
+    "buttonText": "Solicite Já",
+    "buttonHref": "https://wa.me/55169999999999?text=Ola!%20Quero%20solicitar%20um%20orcamento%20para%20Serralheria.",
+    "status": "Online"
+  }
+}

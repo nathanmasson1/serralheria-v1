@@ -1,0 +1,72 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça a Serralheria em Sumaré, empresa especializada em serviços de serralheria em Sumaré - SP e região.",
+    "image": "/images/medicao-para-serralheria.jpg"
+  },
+  "hero": {
+    "label": "Sobre a empresa",
+    "title": "Sobre a Serralheria em Sumaré",
+    "subtitle": "Atendimento especializado para serralheria com agilidade e qualidade em Sumaré - SP.",
+    "image": "/images/serralheria-em-sumare-sp-2.jpg",
+    "imageAlt": "Serviços de serralheria em ação"
+  },
+  "intro": {
+    "paragraphs": [
+      "A Serralheria em Sumaré oferece soluções eficientes e personalizadas para a fabricação e manutenção de produtos metálicos em Sumaré - SP e região.",
+      "Nosso compromisso é atender com transparência desde o primeiro contato, compreendendo suas necessidades e apresentando as melhores opções em serralheria.",
+      "Contamos com uma equipe de profissionais qualificados e tecnologia de ponta para garantir um serviço seguro e de alta qualidade."
+    ],
+    "closingText": "Entre em contato agora e solicite um orçamento para nossos serviços de serralheria.",
+    "closingLinkText": "Entre em contato",
+    "closingLinkHref": "#contato"
+  },
+  "blocks": {
+    "title": "Como trabalhamos",
+    "image": "/images/dono-da-serralheria.jpg",
+    "imageAlt": "Equipe de instalação de serralheria",
+    "items": [
+      {
+        "name": "Processo eficiente",
+        "description": "Seguimos um processo ágil que garante a entrega pontual de nossos serviços."
+      },
+      {
+        "name": "Diferenciais competitivos",
+        "description": "Trabalhamos com materiais de alta qualidade e técnicas inovadoras."
+      },
+      {
+        "name": "Atendimento personalizado",
+        "description": "Nossa equipe está sempre pronta para oferecer um atendimento próximo e focado nas suas necessidades."
+      },
+      {
+        "name": "Serviços variados",
+        "description": "Oferecemos uma ampla gama de serviços, desde fabricação de portões até reformas e estruturas metálicas."
+      }
+    ]
+  },
+  "disk": {
+    "iconText": "SS",
+    "label": "Serralheria com excelência",
+    "title": "Atendimento consultivo.",
+    "text": "Chame no WhatsApp, envie sua solicitação e receba orientação para serviços de serralheria.",
+    "buttonText": "Fale Conosco",
+    "buttonHref": "https://wa.me/5516999999999?text=Ola!%20Gostaria%20de%20solicitar%20um%20orcamento%20para%20esquadrias%20de%20aluminio.",
+    "phone": "(19) 99999-9999"
+  },
+  "contact": {
+    "image": "/images/servicos-prontos-de-serralheria.jpg",
+    "imageAlt": "Serviço de serralheria em ação",
+    "label": "Entre em contato",
+    "title": "Quer saber mais sobre nossos serviços de serralheria?",
+    "paragraphs": [
+      "Seja uma dúvida, sugestão ou pedido de orçamento para serviços de serralheria, estamos à disposição para ajudar.",
+      "Queremos ouvir você. Entre em contato pelo WhatsApp, telefone ou email."
+    ],
+    "emailLabel": "Email",
+    "emailText": "Fale com a nossa equipe através do nosso email.",
+    "email": "contato@serralheriaemsumare.com.br",
+    "emailNote": "Faremos o possível para responder dentro de 24h.",
+    "phoneLabel": "Telefone",
+    "phone": "(19) 99999-9999"
+  }
+}

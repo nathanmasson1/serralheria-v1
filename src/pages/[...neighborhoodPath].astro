@@ -1,0 +1,636 @@
+---
+export const prerender = false;
+
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { readData } from '../lib/readData';
+import { getBusinessSchemaType } from '../lib/businessSchema';
+import {
+  getNeighborhoodPageContent,
+  getNeighborhoodPages,
+  getNeighborhoodPagesConfig,
+} from '../lib/neighborhoodPages';
+
+const config = getNeighborhoodPagesConfig();
+const site = readData<any>('siteConfig.json', {});
+const home = readData<any>('home.json', {});
+const ondeAtendemos = readData<any>('ondeAtendemos.json', {});
+const pluginsConfig = readData<any>('pluginsConfig.json', {});
+const businessSchemaType = getBusinessSchemaType(pluginsConfig);
+const requestedPath = String(Astro.params.neighborhoodPath || '').replace(/^\/+|\/+$/g, '');
+const servicePage = readData<any>('servicos.json', {});
+const requestedService = (servicePage.services?.items || []).find(
+  (item: any) => item.enabled !== false && item.slug === requestedPath
+);
+const serviceItems = (servicePage.services?.items || []).filter((item: any) => item.enabled !== false && item.slug);
+
+function compactText(value: any) {
+  return String(value || '').replace(/\s+/g, ' ').trim();
+}
+
+function getLocalServiceLabel(...values: any[]) {
+  for (const value of values) {
+    const label = compactText(value)
+      .replace(/\s+em\s+.+$/i, '')
+      .replace(/\s+no\s+bairro\s+.+$/i, '')
+      .replace(/\s+na\s+regiao\s+.+$/i, '')
+      .replace(/\s+-\s+.+$/i, '')
+      .replace(/\s*\|\s*.+$/i, '')
+      .trim();
+
+    if (label) return label;
+  }
+
+  return 'Servicos';
+}
+
+if (requestedService) {
+  return Astro.rewrite(`/_service/${requestedService.slug}`);
+}
+
+const neighborhoodPages = getNeighborhoodPages();
+const neighborhood = neighborhoodPages.find((item) => item.url.replace(/^\/+|\/+$/g, '') === requestedPath);
+const requestedSegments = requestedPath.split('/').filter(Boolean);
+const requestedSlug = requestedSegments[requestedSegments.length - 1] || '';
+const friendlyNeighborhood = neighborhoodPages.find((item) => item.slug === requestedSlug);
+const looksLikeLegacyNeighborhoodUrl = /[{}]/.test(requestedPath) || /%7b|%7d/i.test(requestedPath) || requestedPath.startsWith('atendimento/');
+
+if (!neighborhood && friendlyNeighborhood && looksLikeLegacyNeighborhoodUrl) {
+  return Astro.redirect(friendlyNeighborhood.url, 301);
+}
+
+if (!config.enabled || !neighborhood) {
+  return Astro.redirect('/onde-atendemos');
+}
+
+const city = config.city || home.contactInfo?.city || 'Ribeirao Preto';
+const region = config.region || home.contactInfo?.region || 'SP';
+const phoneDisplay = home.contactInfo?.phoneDisplay || site.contact?.phone || site.phone || '(16) 99999-9999';
+const phoneDigits = home.contactInfo?.phoneDigits || String(phoneDisplay).replace(/\D/g, '');
+const serviceLabel = getLocalServiceLabel(
+  ondeAtendemos.hero?.title,
+  servicePage.intro?.title,
+  servicePage.seo?.title,
+  servicePage.services?.title,
+  site.description
+);
+const serviceLabelLower = serviceLabel.toLocaleLowerCase('pt-BR');
+const whatsappMessage = `Ola! Quero um orcamento para ${serviceLabelLower} no bairro ${neighborhood.name}, em ${city}.`;
+const whatsappHref = `https://wa.me/${phoneDigits}?text=${encodeURIComponent(whatsappMessage)}`;
+const heroImage = ondeAtendemos.hero?.image || home.hero?.image || '/images/esquadrias-hero.png';
+const socialImage = ondeAtendemos.seo?.image || heroImage;
+const pageContent = getNeighborhoodPageContent(neighborhood, config, city, region, site.name);
+const title = pageContent.title;
+const description = pageContent.description;
+
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: title,
+  description,
+  provider: {
+    '@type': businessSchemaType,
+    name: site.name || 'Esquadrias Aluminio RP',
+    telephone: phoneDisplay,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: city,
+      addressRegion: region,
+      addressCountry: 'BR',
+    },
+  },
+  areaServed: {
+    '@type': 'Place',
+    name: neighborhood.name,
+  },
+  serviceType: serviceLabel,
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  image={socialImage}
+  canonicalURL={neighborhood.url}
+  breadcrumbs={[
+    { name: 'Início', url: '/' },
+    { name: 'Onde Atendemos', url: '/onde-atendemos/' },
+    { name: neighborhood.name, url: neighborhood.url },
+  ]}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(serviceSchema)} />
+
+  <section class="neighborhood-hero">
+    <div class="neighborhood-hero-bg" aria-hidden="true">
+      <img src={heroImage} alt="" />
+    </div>
+    <div class="neighborhood-hero-overlay" aria-hidden="true"></div>
+    <div class="container neighborhood-hero-inner">
+      <a class="back-link" href="/onde-atendemos">Onde atendemos</a>
+      <span class="section-kicker">Bairro atendido</span>
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">{pageContent.ctaButtonText}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="neighborhood-content">
+    <div class="container content-grid">
+      <article class="content-copy">
+        <span class="section-kicker">Atendimento local</span>
+        <h2>{serviceLabel} no bairro {neighborhood.name}</h2>
+        <p>{pageContent.intro}</p>
+        <p>{pageContent.bodyText}</p>
+        <p>
+          O atendimento depende da disponibilidade por endereco, tipo de projeto e agenda de instalacao.
+          Para confirmar a melhor opcao, envie uma mensagem com o bairro, medidas aproximadas e prazo desejado.
+        </p>
+      </article>
+
+      <aside class="info-panel">
+        <strong>{neighborhood.name}</strong>
+        <span>{city} - {region}</span>
+        <p>Fabricacao e instalacao combinadas conforme disponibilidade da equipe.</p>
+      </aside>
+    </div>
+  </section>
+
+  {serviceItems.length > 0 && (
+    <section class="service-posts-section">
+      <div class="container">
+        <div class="service-posts-heading">
+          <span class="section-kicker">Servicos disponiveis</span>
+          <h2>{servicePage.services?.title || 'Servicos e Produtos'}</h2>
+          <p>Veja os servicos disponiveis para atendimento no bairro {neighborhood.name}.</p>
+        </div>
+
+        <div class="service-posts-grid">
+          {serviceItems.map((item: any) => (
+            <article class="service-post-card">
+              <a class="service-post-image" href={`/${item.slug}`}>
+                <img src={item.image || '/images/esquadrias-fachada.png'} alt={item.imageAlt || item.title} loading="lazy" />
+              </a>
+              <div class="service-post-copy">
+                <span>{item.icon || 'RP'}</span>
+                <h3><a href={`/${item.slug}`}>{item.title}</a></h3>
+                <p>{item.text}</p>
+                <a class="service-post-link" href={`/${item.slug}`}>{servicePage.services?.buttonText || 'Saiba mais'}</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="neighborhood-cta">
+    <div class="container cta-box">
+      <div>
+        <span class="section-kicker">Orçamento rápido</span>
+        <h2>{pageContent.ctaTitle}</h2>
+        <p>{pageContent.ctaText}</p>
+      </div>
+      <a class="btn-dark" href={whatsappHref} target="_blank" rel="noopener noreferrer">{pageContent.ctaButtonText}</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  :global(body) {
+    background: #fff;
+  }
+
+  .neighborhood-hero {
+    position: relative;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: calc(var(--navbar-height) + 58px) 0 76px;
+    overflow: hidden;
+    background: var(--color-bg-dark);
+  }
+
+  .neighborhood-hero-bg,
+  .neighborhood-hero-bg img,
+  .neighborhood-hero-overlay {
+    position: absolute;
+    inset: 0;
+  }
+
+  .neighborhood-hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .neighborhood-hero-overlay {
+    background:
+      linear-gradient(90deg, rgba(var(--color-dark-rgb), 0.92), rgba(var(--color-dark-rgb), 0.7) 52%, rgba(var(--color-dark-rgb), 0.24)),
+      linear-gradient(0deg, rgba(var(--color-dark-rgb), 0.42), rgba(var(--color-dark-rgb), 0.08));
+  }
+
+  .neighborhood-hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container-max);
+    color: #fff;
+  }
+
+  .back-link,
+  .section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primary-light);
+    font-size: 0.82rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0;
+  }
+
+  .back-link {
+    margin-bottom: 18px;
+  }
+
+  .back-link:hover {
+    color: var(--color-primary-lighter);
+  }
+
+  .section-kicker {
+    margin-bottom: 16px;
+  }
+
+  .section-kicker::before {
+    content: '';
+    width: 28px;
+    height: 3px;
+    border-radius: 999px;
+    background: currentColor;
+  }
+
+  .neighborhood-hero h1 {
+    max-width: 880px;
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 3.55rem;
+    line-height: 1.06;
+    letter-spacing: 0;
+    margin-bottom: 18px;
+  }
+
+  .neighborhood-hero p {
+    max-width: 720px;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 1.15rem;
+    line-height: 1.72;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-dark {
+    min-height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 0 22px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0;
+  }
+
+  .btn-primary {
+    background: var(--color-accent);
+    color: #fff;
+    box-shadow: 0 14px 34px rgba(var(--color-accent-rgb), 0.22);
+  }
+
+  .btn-primary:hover {
+    background: var(--color-accent-dark);
+    color: #fff;
+  }
+
+  .btn-secondary {
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+  }
+
+  .btn-secondary:hover {
+    color: #fff;
+    border-color: var(--color-primary-light);
+  }
+
+  .neighborhood-content {
+    padding: 88px 0 96px;
+    background: #fff;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 46px;
+    align-items: start;
+  }
+
+  .content-copy {
+    max-width: 820px;
+  }
+
+  .content-copy .section-kicker {
+    color: var(--color-primary);
+  }
+
+  .content-copy h2 {
+    font-family: var(--font-heading);
+    color: #152033;
+    font-size: 2.35rem;
+    line-height: 1.16;
+    letter-spacing: 0;
+    margin-bottom: 18px;
+  }
+
+  .content-copy p {
+    color: #5e697b;
+    font-size: 1.07rem;
+    line-height: 1.8;
+  }
+
+  .content-copy p + p {
+    margin-top: 16px;
+  }
+
+  .info-panel {
+    border-radius: 8px;
+    background: var(--color-primary-surface);
+    border: 1px solid var(--color-primary-surface);
+    padding: 28px;
+    position: sticky;
+    top: calc(var(--navbar-height) + 24px);
+  }
+
+  .info-panel strong {
+    display: block;
+    color: var(--color-primary-medium);
+    font-size: 1.45rem;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+
+  .info-panel span {
+    display: block;
+    color: var(--color-primary);
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+
+  .info-panel p {
+    color: #5e697b;
+    line-height: 1.65;
+    margin-top: 16px;
+  }
+
+  .service-posts-section {
+    padding: 84px 0 92px;
+    background: #f8fbff;
+    border-top: 1px solid #e4e8ef;
+  }
+
+  .service-posts-heading {
+    max-width: 760px;
+    margin-bottom: 30px;
+  }
+
+  .service-posts-heading h2 {
+    color: #152033;
+    font-family: var(--font-heading);
+    font-size: 2.35rem;
+    line-height: 1.16;
+    letter-spacing: 0;
+    margin-bottom: 12px;
+  }
+
+  .service-posts-heading p {
+    color: #5e697b;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .service-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .service-post-card {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    border: 1px solid var(--color-primary-surface);
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(16, 37, 66, 0.07);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .service-post-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-primary-light);
+    box-shadow: 0 18px 42px rgba(16, 37, 66, 0.11);
+  }
+
+  .service-post-image {
+    display: block;
+    height: 190px;
+    overflow: hidden;
+    background: var(--color-primary-surface);
+  }
+
+  .service-post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 240ms ease;
+  }
+
+  .service-post-card:hover .service-post-image img {
+    transform: scale(1.035);
+  }
+
+  .service-post-copy {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .service-post-copy > span {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--color-primary-surface);
+    color: var(--color-primary);
+    font-size: 0.82rem;
+    font-weight: 900;
+    margin-bottom: 16px;
+  }
+
+  .service-post-card h3 {
+    font-family: var(--font-heading);
+    color: var(--color-primary-medium);
+    font-size: 1.22rem;
+    line-height: 1.25;
+    letter-spacing: 0;
+  }
+
+  .service-post-card h3 a {
+    color: inherit;
+  }
+
+  .service-post-card h3 a:hover {
+    color: var(--color-primary);
+  }
+
+  .service-post-card p {
+    flex: 1;
+    color: #697386;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  .service-post-link {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    border-bottom: 3px solid var(--color-primary-lighter);
+    color: var(--color-primary);
+    font-size: 0.86rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-top: 18px;
+  }
+
+  .service-post-link:hover {
+    color: var(--color-primary-light);
+    border-color: var(--color-primary-light);
+  }
+
+  .neighborhood-cta {
+    padding: 76px 0;
+    background: var(--color-primary-surface);
+  }
+
+  .cta-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 28px;
+    align-items: center;
+    border-radius: 8px;
+    background: linear-gradient(120deg, var(--color-primary-medium), var(--color-primary-light));
+    padding: 34px;
+    box-shadow: 0 22px 55px rgba(var(--color-primary-rgb), 0.22);
+  }
+
+  .cta-box .section-kicker {
+    color: var(--color-primary-lighter);
+    margin-bottom: 10px;
+  }
+
+  .cta-box h2 {
+    font-family: var(--font-heading);
+    color: #fff;
+    font-size: 2.15rem;
+    line-height: 1.12;
+    letter-spacing: 0;
+    margin-bottom: 8px;
+  }
+
+  .cta-box p {
+    color: rgba(255, 255, 255, 0.78);
+    line-height: 1.65;
+  }
+
+  .btn-dark {
+    background: #fff;
+    color: var(--color-primary);
+    white-space: nowrap;
+  }
+
+  .btn-dark:hover {
+    background: var(--color-primary-surface);
+    color: var(--color-primary-medium);
+  }
+
+  @media (max-width: 900px) {
+    .content-grid,
+    .cta-box {
+      grid-template-columns: 1fr;
+    }
+
+    .service-posts-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .info-panel {
+      position: static;
+    }
+
+    .btn-dark {
+      width: fit-content;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .neighborhood-hero {
+      min-height: 470px;
+      padding: calc(var(--navbar-height) + 44px) 0 60px;
+    }
+
+    .neighborhood-hero h1 {
+      font-size: 2.35rem;
+    }
+
+    .neighborhood-hero p,
+    .content-copy p {
+      font-size: 1rem;
+    }
+
+    .neighborhood-content,
+    .service-posts-section,
+    .neighborhood-cta {
+      padding: 64px 0;
+    }
+
+    .content-copy h2,
+    .cta-box h2 {
+      font-size: 2rem;
+    }
+
+    .hero-actions,
+    .btn-primary,
+    .btn-secondary,
+    .btn-dark {
+      width: 100%;
+    }
+
+    .service-posts-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-box,
+    .service-post-copy,
+    .info-panel {
+      padding: 24px;
+    }
+  }
+</style>

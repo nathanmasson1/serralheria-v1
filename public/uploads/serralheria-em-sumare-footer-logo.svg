@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title">
+  <title id="title">Serralheria em Sumaré</title>
+  <g fill="none" stroke="#ffffff" stroke-width="13" stroke-linejoin="round">
+    <path d="M25 60 63 22l38 38-38 38z"/>
+    <path d="M60 60 98 22l38 38-38 38z"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial, sans-serif" font-weight="700">
+    <text x="165" y="49" font-size="30">SERRALHERIA</text>
+    <text x="165" y="86" font-size="37">EM <tspan fill="#68b5ff">SUMARÉ</tspan></text>
+  </g>
+</svg>

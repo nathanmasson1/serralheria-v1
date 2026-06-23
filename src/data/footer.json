@@ -1,0 +1,99 @@
+{
+  "logo": "/uploads/serralheria-em-sumare-footer-logo.svg",
+  "logoAlt": "Serralheria em Sumaré",
+  "about": "Esquadrias de alumínio sob medida, com qualidade, precisão e acabamento para valorizar seu projeto.",
+  "social": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/",
+      "icon": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.7 1.7a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6ZM12 7.3a4.7 4.7 0 1 1 0 9.4 4.7 4.7 0 0 1 0-9.4Zm0 2a2.7 2.7 0 1 0 0 5.4 2.7 2.7 0 0 0 0-5.4Z\"></path></svg>"
+    },
+    {
+      "label": "Youtube",
+      "href": "https://www.youtube.com/",
+      "icon": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M21.6 7.2s-.2-1.5-.8-2.1c-.8-.8-1.7-.8-2.1-.9C15.8 4 12 4 12 4s-3.8 0-6.7.2c-.4.1-1.3.1-2.1.9-.6.6-.8 2.1-.8 2.1S2.2 9 2.2 10.8v1.7c0 1.8.2 3.6.2 3.6s.2 1.5.8 2.1c.8.8 1.9.8 2.4.9 1.7.2 6.4.2 6.4.2s3.8 0 6.7-.3c.4 0 1.3-.1 2.1-.8.6-.6.8-2.1.8-2.1s.2-1.8.2-3.6v-1.7c0-1.8-.2-3.6-.2-3.6ZM10.1 14.5V8.4l5.8 3.1-5.8 3Z\"></path></svg>"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://pt-br.facebook.com/",
+      "icon": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M14 8.5h2.2V5.1c-.4-.1-1.7-.2-3.2-.2-3.1 0-5.2 1.9-5.2 5.4v3H4.5V17h3.3v7h4V17h3.3l.5-3.7h-3.8v-2.6c0-1.1.3-2.2 2.2-2.2Z\"></path></svg>"
+    },
+    {
+      "label": "Linkedin",
+      "href": "https://br.linkedin.com/",
+      "icon": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M6.9 21H3.3V9h3.6v12ZM5.1 7.4A2.1 2.1 0 1 1 5.1 3a2.1 2.1 0 0 1 0 4.4ZM21 21h-3.6v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V21H9.8V9h3.4v1.6h.1a3.7 3.7 0 0 1 3.3-1.8c3.6 0 4.3 2.4 4.3 5.5V21Z\"></path></svg>"
+    }
+  ],
+  "columns": [
+    {
+      "heading": "Serviços",
+      "links": [
+        {
+          "href": "/servicos",
+          "label": "Portas e janelas"
+        },
+        {
+          "href": "/servicos",
+          "label": "Linha Gold e Suprema"
+        },
+        {
+          "href": "/servicos",
+          "label": "Fachadas e pele de vidro"
+        },
+        {
+          "href": "/servicos",
+          "label": "Portões de alumínio"
+        },
+        {
+          "href": "/servicos",
+          "label": "Guarda-corpos"
+        }
+      ]
+    },
+    {
+      "heading": "Acesse",
+      "links": [
+        {
+          "href": "/",
+          "label": "Início"
+        },
+        {
+          "href": "/blog",
+          "label": "Blog"
+        },
+        {
+          "href": "/contato",
+          "label": "Contato"
+        },
+        {
+          "href": "/sobre",
+          "label": "Sobre"
+        },
+        {
+          "href": "/onde-atendemos",
+          "label": "Onde Atendemos"
+        },
+        {
+          "href": "/termos",
+          "label": "Termos de Uso"
+        },
+        {
+          "href": "/privacidade",
+          "label": "Política de Privacidade"
+        }
+      ]
+    }
+  ],
+  "nap": {
+    "heading": "Contato",
+    "name": "Serralheria em Sumaré",
+    "address": "Sumaré - SP, 13170-000",
+    "phones": [
+      "(19) 9999-9999"
+    ],
+    "whatsapp": "(19) 99999-9999",
+    "email": "contato@serralheriaemsumare.com.br"
+  },
+  "copyright": "© {year} Serralheria em Sumaré. Todos os direitos reservados.",
+  "disclaimer": ""
+}

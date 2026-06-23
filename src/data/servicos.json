@@ -1,0 +1,717 @@
+{
+  "seo": {
+    "title": "Serviços de Serralheria em Sumaré - SP",
+    "description": "Serviços de serralheria de alta qualidade em Sumaré e região, atendendo suas necessidades com profissionalismo.",
+    "image": "/images/servicos-da-serralheria-em-sumare-sp.jpg"
+  },
+  "contactInfo": {
+    "phoneDisplay": "(19) 99999-9999",
+    "phoneDigits": "55199999999999",
+    "whatsappMessage": "Olá! Gostaria de solicitar um orçamento para serviços de serralheria.",
+    "city": "Sumaré",
+    "region": "SP",
+    "siteUrl": "https://serralheriaemsumare.com.br"
+  },
+  "hero": {
+    "label": "",
+    "title": "Serviços",
+    "subtitle": "",
+    "image": "/images/esquadrias-hero.png",
+    "imageAlt": "Serviços de serralheria",
+    "primaryButtonText": "Solicitar orçamento",
+    "secondaryButtonText": "(19) 99999-9999"
+  },
+  "intro": {
+    "label": "O que fazemos",
+    "title": "Serviços de Serralheria com Qualidade e Precisão",
+    "subtitle": "Atendemos sua necessidade de fabricação e manutenção de estruturas metálicas com excelência.",
+    "image": "/images/esquadrias-instalacao.png",
+    "imageAlt": "Serralheria em ação",
+    "paragraphs": []
+  },
+  "services": {
+    "label": "",
+    "title": "Serviços",
+    "subtitle": "",
+    "buttonText": "Saiba mais",
+    "items": [
+      {
+        "id": "fabricacao-portao",
+        "slug": "fabricacao-portao",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "01",
+        "title": "Fabricação de Portão",
+        "text": "Solução ideal para segurança e estilo na sua entrada.",
+        "image": "/images/fabricacao-de-portao-serralheria-sumare-sp.jpg",
+        "imageAlt": "Fabricação de portão",
+        "detail": {
+          "heroTitle": "Fabricação de Portão em Sumaré",
+          "heroSubtitle": "Solução ideal para segurança e estilo na sua entrada.",
+          "heroImage": "/images/fabricacao-de-portao-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portões de qualidade e durabilidade",
+          "introParagraphs": [
+            "Realizamos a fabricação de portões personalizados para sua residência ou empresa.",
+            "Nossos profissionais garantem um trabalho seguro e eficiente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos portões fabricados",
+              "text": "Os portões fabricados são projetados para oferecer segurança e estética."
+            },
+            {
+              "title": "Orçamento para fabricação",
+              "text": "Os preços variam conforme o modelo e a complexidade do projeto. Entre em contato para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre fabricação de portões",
+          "faqItems": [
+            {
+              "question": "Qual o tempo de fabricação?",
+              "answer": "O tempo varia conforme o modelo e a complexidade do portão."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Serralheria em Sumaré é referência em fabricação e instalação de portões.",
+            "Nosso compromisso é oferecer atendimento de excelência e produtos de qualidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare.jpg",
+          "benefits": [
+            "Atendimento personalizado",
+            "Materiais de alta qualidade",
+            "Equipe especializada",
+            "Preços competitivos"
+          ]
+        }
+      },
+      {
+        "id": "porta-aco-enrolar",
+        "slug": "porta-aco-enrolar",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "02",
+        "title": "Porta de Aço e de Enrolar",
+        "text": "Solução prática e segura para acessos comerciais.",
+        "image": "/images/porta-de-aco-e-de-enrolar-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de porta de aço e de enrolar",
+        "detail": {
+          "heroTitle": "Instalação de Porta de Aço e de Enrolar em Sumaré",
+          "heroSubtitle": "Solução prática e segura para acessos comerciais.",
+          "heroImage": "/images/porta-de-aco-e-de-enrolar-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portas de Aço e de Enrolar com resistência",
+          "introParagraphs": [
+            "Oferecemos a instalação de portas de aço e de enrolar que garantem segurança e funcionalidade.",
+            "Nossos produtos são projetados para atender as necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens das portas de aço",
+              "text": "As portas de aço são duráveis e oferecem alto nível de segurança."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portas de aço",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade de portas e o tipo de instalação."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Basta entrar em contato pelo telefone ou WhatsApp e fornecer as informações necessárias."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-2.jpg",
+          "benefits": [
+            "Instalação rápida",
+            "Variedade de modelos",
+            "Atendimento 24 horas",
+            "Preços justos"
+          ]
+        }
+      },
+      {
+        "id": "porta-ferro",
+        "slug": "porta-ferro",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "03",
+        "title": "Porta de Ferro",
+        "text": "Portas de ferro que aliam segurança e robustez.",
+        "image": "/images/porta-de-ferro-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de porta de ferro",
+        "detail": {
+          "heroTitle": "Instalação de Porta de Ferro em Sumaré",
+          "heroSubtitle": "Portas de ferro que aliam segurança e robustez.",
+          "heroImage": "/images/porta-de-ferro-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portas de Ferro com durabilidade",
+          "introParagraphs": [
+            "Realizamos a instalação de portas de ferro que garantem segurança e estilo.",
+            "Nossos produtos são projetados para atender as necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Benefícios das portas de ferro",
+              "text": "As portas de ferro oferecem alta resistência e segurança."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam de acordo com o projeto. Entre em contato para um orçamento personalizado."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portas de ferro",
+          "faqItems": [
+            {
+              "question": "As portas são personalizáveis?",
+              "answer": "Sim, trabalhamos com diversos modelos e acabamentos."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Entre em contato pelo telefone ou WhatsApp com os detalhes do seu projeto."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-3.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Produtos de alta durabilidade",
+            "Instalação segura",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "fabricacao-grade",
+        "slug": "fabricacao-grade",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "04",
+        "title": "Fabricação de Grade",
+        "text": "Grades que oferecem segurança e proteção.",
+        "image": "/images/fabricacao-de-grade-serralheria-sumare-sp.jpg",
+        "imageAlt": "Fabricação de grade",
+        "detail": {
+          "heroTitle": "Fabricação de Grade em Sumaré",
+          "heroSubtitle": "Grades que oferecem segurança e proteção.",
+          "heroImage": "/images/fabricacao-de-grade-serralheria-sumare-sp.jpg",
+          "contentTitle": "Grades de qualidade e segurança",
+          "introParagraphs": [
+            "Realizamos a fabricação de grades personalizadas para sua residência ou empresa.",
+            "Nossos produtos garantem segurança e estética."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens das grades fabricadas",
+              "text": "As grades fabricadas são projetadas para oferecer segurança e proteção."
+            },
+            {
+              "title": "Orçamento para fabricação",
+              "text": "Os preços variam conforme o modelo e a complexidade do projeto. Entre em contato para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre fabricação de grades",
+          "faqItems": [
+            {
+              "question": "Qual o tempo de fabricação?",
+              "answer": "O tempo varia conforme o modelo e a complexidade da grade."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Serralheria em Sumaré é referência em fabricação e instalação de grades.",
+            "Nosso compromisso é oferecer atendimento de excelência e produtos de qualidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-4.jpg",
+          "benefits": [
+            "Atendimento personalizado",
+            "Materiais de alta qualidade",
+            "Equipe especializada",
+            "Preços competitivos"
+          ]
+        }
+      },
+      {
+        "id": "portao-garagem",
+        "slug": "portao-garagem",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "05",
+        "title": "Portão de Garagem",
+        "text": "Portões de garagem que garantem segurança e praticidade.",
+        "image": "/images/portao-de-garagem-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de portão de garagem",
+        "detail": {
+          "heroTitle": "Instalação de Portão de Garagem em Sumaré",
+          "heroSubtitle": "Portões de garagem que garantem segurança e praticidade.",
+          "heroImage": "/images/portao-de-garagem-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portões de Garagem com resistência",
+          "introParagraphs": [
+            "Realizamos a instalação de portões de garagem que garantem segurança e funcionalidade.",
+            "Nossos produtos são projetados para atender as necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos portões de garagem",
+              "text": "Os portões de garagem proporcionam segurança e praticidade para o seu dia a dia."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portões de garagem",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade de portões e o tipo de instalação."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-5.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Produtos de alta durabilidade",
+            "Instalação segura",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "portao-pivotante",
+        "slug": "portao-pivotante",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "06",
+        "title": "Portão Pivotante",
+        "text": "Portões pivotantes que oferecem elegância e praticidade.",
+        "image": "/images/portao-pivotante-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de portão pivotante",
+        "detail": {
+          "heroTitle": "Instalação de Portão Pivotante em Sumaré",
+          "heroSubtitle": "Portões pivotantes que oferecem elegância e praticidade.",
+          "heroImage": "/images/portao-pivotante-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portões Pivotantes com estilo",
+          "introParagraphs": [
+            "Realizamos a instalação de portões pivotantes que garantem funcionalidade e beleza.",
+            "Ideais para entradas que requerem um toque especial."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos portões pivotantes",
+              "text": "Os portões pivotantes proporcionam um design elegante e são fáceis de operar."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portões pivotantes",
+          "faqItems": [
+            {
+              "question": "Qual o tempo de instalação?",
+              "answer": "O tempo varia conforme a quantidade de portões e o tipo de instalação."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-6.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Produtos de alta durabilidade",
+            "Instalação segura",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "portao-basculante",
+        "slug": "portao-basculante",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "07",
+        "title": "Portão Basculante",
+        "text": "Portões basculantes que oferecem praticidade e segurança.",
+        "image": "/images/portao-basculante-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de portão basculante",
+        "detail": {
+          "heroTitle": "Instalação de Portão Basculante em Sumaré",
+          "heroSubtitle": "Portões basculantes que oferecem praticidade e segurança.",
+          "heroImage": "/images/portao-basculante-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portões Basculantes com resistência",
+          "introParagraphs": [
+            "Realizamos a instalação de portões basculantes que garantem segurança e funcionalidade.",
+            "Nossos produtos são projetados para atender as necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos portões basculantes",
+              "text": "Os portões basculantes oferecem uma solução prática para espaços reduzidos."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portões basculantes",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade de portões e o tipo de instalação."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-7.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Produtos de alta durabilidade",
+            "Instalação segura",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "portao-deslizante",
+        "slug": "portao-deslizante",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "08",
+        "title": "Portão Deslizante",
+        "text": "Portões deslizantes que oferecem segurança e praticidade.",
+        "image": "/images/portao-deslizante-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de portão deslizante",
+        "detail": {
+          "heroTitle": "Instalação de Portão Deslizante em Sumaré",
+          "heroSubtitle": "Portões deslizantes que oferecem segurança e praticidade.",
+          "heroImage": "/images/portao-deslizante-serralheria-sumare-sp.jpg",
+          "contentTitle": "Portões Deslizantes com resistência",
+          "introParagraphs": [
+            "Realizamos a instalação de portões deslizantes que garantem segurança e funcionalidade.",
+            "Nossos produtos são projetados para atender as necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos portões deslizantes",
+              "text": "Os portões deslizantes economizam espaço e proporcionam segurança."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de portões deslizantes",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade de portões e o tipo de instalação."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-8.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Produtos de alta durabilidade",
+            "Instalação segura",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "reforma-portao",
+        "slug": "reforma-portao",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "09",
+        "title": "Reforma de Portão",
+        "text": "Reformas que trazem nova vida ao seu portão.",
+        "image": "/images/reforma-de-portao-serralheria-sumare-sp.jpg",
+        "imageAlt": "Reforma de portão",
+        "detail": {
+          "heroTitle": "Reforma de Portão em Sumaré",
+          "heroSubtitle": "Reformas que trazem nova vida ao seu portão.",
+          "heroImage": "/images/reforma-de-portao-serralheria-sumare-sp.jpg",
+          "contentTitle": "Reformas de Portão com qualidade",
+          "introParagraphs": [
+            "Realizamos reformas de portões para restaurar sua funcionalidade e aparência.",
+            "Nossos serviços garantem um resultado duradouro."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens da reforma de portão",
+              "text": "A reforma do portão pode economizar custos e prolongar sua vida útil."
+            },
+            {
+              "title": "Orçamento para reforma",
+              "text": "Os preços variam conforme o modelo e a complexidade do serviço. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre reforma de portão",
+          "faqItems": [
+            {
+              "question": "Qual o prazo para reforma?",
+              "answer": "O prazo varia conforme a condição do portão e o tipo de serviço."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Envie suas informações e nós responderemos rapidamente com um orçamento."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-9.jpg",
+          "benefits": [
+            "Atendimento especializado",
+            "Materiais de alta qualidade",
+            "Equipe de profissionais",
+            "Preços acessíveis"
+          ]
+        }
+      },
+      {
+        "id": "toldo-policarbonato",
+        "slug": "toldo-policarbonato",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "10",
+        "title": "Toldo de Policarbonato",
+        "text": "Toldos que oferecem proteção e estilo.",
+        "image": "/images/toldo-de-policarbonato-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de toldo de policarbonato",
+        "detail": {
+          "heroTitle": "Instalação de Toldo de Policarbonato em Sumaré",
+          "heroSubtitle": "Toldos que oferecem proteção e estilo.",
+          "heroImage": "/images/toldo-de-policarbonato-serralheria-sumare-sp.jpg",
+          "contentTitle": "Toldos de Policarbonato com qualidade",
+          "introParagraphs": [
+            "Realizamos a instalação de toldos de policarbonato para proteção contra intempéries.",
+            "Nossos produtos são duráveis e estéticos."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens dos toldos de policarbonato",
+              "text": "Os toldos de policarbonato são leves, resistentes e proporcionam proteção UV."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de toldos",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade e o tipo de toldo."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Basta entrar em contato pelo telefone ou WhatsApp e fornecer as informações necessárias."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-10.jpg",
+          "benefits": [
+            "Atendimento personalizado",
+            "Materiais de alta qualidade",
+            "Equipe especializada",
+            "Preços competitivos"
+          ]
+        }
+      },
+      {
+        "id": "cobertura-policarbonato",
+        "slug": "cobertura-policarbonato",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "11",
+        "title": "Cobertura de Policarbonato",
+        "text": "Coberturas que oferecem proteção e estética.",
+        "image": "/images/cobertura-de-policarbonato-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de cobertura de policarbonato",
+        "detail": {
+          "heroTitle": "Instalação de Cobertura de Policarbonato em Sumaré",
+          "heroSubtitle": "Coberturas que oferecem proteção e estética.",
+          "heroImage": "/images/cobertura-de-policarbonato-serralheria-sumare-sp.jpg",
+          "contentTitle": "Coberturas de Policarbonato com qualidade",
+          "introParagraphs": [
+            "Realizamos a instalação de coberturas de policarbonato que garantem proteção contra intempéries.",
+            "Nossos produtos são duráveis e estéticos."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens das coberturas de policarbonato",
+              "text": "As coberturas de policarbonato são leves, resistentes e proporcionam proteção UV."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o modelo e a complexidade da instalação. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre instalação de coberturas",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade e o tipo de cobertura."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Basta entrar em contato pelo telefone ou WhatsApp e fornecer as informações necessárias."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-11.jpg",
+          "benefits": [
+            "Atendimento personalizado",
+            "Materiais de alta qualidade",
+            "Equipe especializada",
+            "Preços competitivos"
+          ]
+        }
+      },
+      {
+        "id": "estruturas-metalicas",
+        "slug": "estruturas-metalicas",
+        "enabled": true,
+        "featuredOnHome": true,
+        "icon": "12",
+        "title": "Estruturas Metálicas em Geral",
+        "text": "Soluções em estruturas metálicas para diversos projetos.",
+        "image": "/images/estruturas-metalicas-em-geral-serralheria-sumare-sp.jpg",
+        "imageAlt": "Instalação de estruturas metálicas",
+        "detail": {
+          "heroTitle": "Instalação de Estruturas Metálicas em Sumaré",
+          "heroSubtitle": "Soluções em estruturas metálicas para diversos projetos.",
+          "heroImage": "/images/estruturas-metalicas-em-geral-serralheria-sumare-sp.jpg",
+          "contentTitle": "Estruturas Metálicas com qualidade",
+          "introParagraphs": [
+            "Realizamos a instalação de estruturas metálicas para diversas aplicações.",
+            "Nossos produtos são duráveis e adaptáveis às necessidades do cliente."
+          ],
+          "sections": [
+            {
+              "title": "Vantagens das estruturas metálicas",
+              "text": "As estruturas metálicas oferecem resistência e versatilidade."
+            },
+            {
+              "title": "Orçamento para instalação",
+              "text": "Os preços variam conforme o projeto e a complexidade. Consulte-nos para um orçamento."
+            }
+          ],
+          "faqTitle": "Dúvidas comuns sobre estruturas metálicas",
+          "faqItems": [
+            {
+              "question": "Qual o prazo de entrega?",
+              "answer": "O prazo varia conforme a quantidade e o tipo de estrutura."
+            },
+            {
+              "question": "Como solicitar um orçamento?",
+              "answer": "Basta entrar em contato pelo telefone ou WhatsApp e fornecer as informações necessárias."
+            }
+          ],
+          "aboutTitle": "Quem somos",
+          "aboutParagraphs": [
+            "Na Serralheria em Sumaré, focamos em oferecer produtos de qualidade e atendimento diferenciado.",
+            "Estamos sempre prontos para atender nossos clientes com agilidade."
+          ],
+          "aboutImage": "/images/nosso-time-serralheria-sumare-12.jpg",
+          "benefits": [
+            "Atendimento personalizado",
+            "Materiais de alta qualidade",
+            "Equipe especializada",
+            "Preços competitivos"
+          ]
+        }
+      }
+    ]
+  },
+  "process": {
+    "label": "Como funciona",
+    "title": "Do orçamento à instalação",
+    "subtitle": "Atendimento simples e acompanhamento em todas as etapas.",
+    "steps": []
+  },
+  "cta": {
+    "iconText": "SS",
+    "label": "Serralheria em Sumaré",
+    "title": "Solicite um orçamento pelo WhatsApp",
+    "text": "Executamos seu projeto com precisão, qualidade e eficiência.",
+    "buttonText": "Fale conosco"
+  },
+  "faq": {
+    "label": "Perguntas frequentes",
+    "title": "Dúvidas sobre nossos serviços",
+    "subtitle": "",
+    "items": {
+      "question": "Nova pergunta",
+      "answer": "Nova resposta."
+    }
+  },
+  "contact": {
+    "label": "Orçamento",
+    "title": "Conte-nos sobre seu projeto",
+    "text": "Envie detalhes sobre suas necessidades em serralheria para receber uma avaliação.",
+    "cardLabel": "Fale agora",
+    "buttonText": "Receber orçamento"
+  }
+}

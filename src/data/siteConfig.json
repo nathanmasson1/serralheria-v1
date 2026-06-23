@@ -1,0 +1,50 @@
+{
+  "name": "Serralheria em Sumaré",
+  "description": "Serralheria em Sumaré, fabricação de portão, porta de aço, portão basculante e estruturas metálicas em geral.",
+  "topbarText": "Serviços de Serralheria em Sumaré e Região",
+  "url": "https://serralheriaemsumare.com.br",
+  "author": "Esquadrias AlumÃ­nio RP",
+  "language": "pt-BR",
+  "logo": "/uploads/serralheria-em-sumare-logo.svg",
+  "footerLogo": "/uploads/serralheria-em-sumare-footer-logo.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "RP",
+  "ctaText": "OrÃ§amento",
+  "ctaHref": "#contato",
+  "theme": {
+    "primary": "#0758bb",
+    "accent": "#16bd61",
+    "font": "outfit",
+    "dark": "#111a26"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/",
+    "twitter": "",
+    "facebook": "https://pt-br.facebook.com/",
+    "pinterest": "",
+    "youtube": "https://www.youtube.com/",
+    "linkedin": "",
+    "github": ""
+  },
+  "contact": {
+    "email": "contato@serralheriaemsumare.com.br",
+    "phone": "(19) 99999-9999",
+    "whatsapp": "5519999999999",
+    "address": "Sumaré - SP",
+    "name": "Esquadrias AlumÃ­nio RP",
+    "whatsappMessage": "Olá! Vim pelo site. Gostaria de solicitar um orçamento para serviços de serralheria."
+  },
+  "phone": "(16) 99999-9999",
+  "address": "RibeirÃ£o Preto - SP",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "description": "Serviços de serralheria em Sumaré e região de SP.",
+    "copyright": "Serralheria em Sumaré"
+  },
+  "seo": {
+    "description": "Serralheria em Sumaré, fabricação de portão, porta de aço, portão basculante e estruturas metálicas em geral. Solicite seu orçamento.",
+    "title": "Serralheria em Sumaré - fabricação de portão, porta de aço e estruturas metálicas em geral"
+  }
+}

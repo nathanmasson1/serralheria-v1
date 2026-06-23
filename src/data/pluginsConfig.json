@@ -1,0 +1,109 @@
+{
+    "metaPixel": {
+        "pixelId": ""
+    },
+    "socialShare": {
+        "enabled": true,
+        "sectionTitle": "Compartilhe nas redes sociais",
+        "platforms": [
+            "facebook",
+            "twitter",
+            "whatsapp",
+            "telegram",
+            "linkedin",
+            "pinterest"
+        ],
+        "style": "icon"
+    },
+    "cookieConsent": {
+        "enabled": true,
+        "headline": "Privacidade e Cookies",
+        "description": "Utilizamos cookies para melhorar sua experiencia. Ao clicar em \"Aceitar\", voce concorda com nossa politica de privacidade.",
+        "buttonAccept": "Aceitar",
+        "buttonReject": "Ler Politica",
+        "rejectUrl": "/privacidade",
+        "position": "bottom"
+    },
+    "seo": {
+        "enabled": true,
+        "orgName": "Serralheria em Sumaré",
+        "orgLogo": "/uploads/serralheria-em-sumare-logo.svg",
+        "sameAs": [],
+        "businessSchemaType": "HomeAndConstructionBusiness",
+        "businessSchemaCustomType": "",
+        "articleSchema": true,
+        "breadcrumbSchema": true,
+        "websiteSchema": true
+    },
+    "neighborhoodPages": {
+        "enabled": true,
+        "basePath": "/bairros",
+        "titleTemplate": "{bairro}, Sumaré, {cidade} - {estado} - SP",
+        "descriptionTemplate": "Conheça os serviços de serralheria disponíveis em {bairro}, Sumaré - SP. Entre em contato para um orçamento.",
+        "introTemplate": "Oferecemos serviços de serralheria em {bairro}, Sumaré - SP. Confira o que podemos fazer por você.",
+        "ctaTitle": "Solicite seu orçamento",
+        "ctaText": "Entre em contato e saiba mais sobre nossos serviços em {bairro}.",
+        "ctaButtonText": "Fale Conosco",
+        "city": "Sumaré",
+        "region": "SP"
+    },
+    "relatedPosts": {
+        "enabled": false,
+        "count": 3
+    },
+    "adsense": {
+        "publisherId": ""
+    },
+    "redirects": {
+        "enabled": true
+    },
+    "ai": {
+        "provider": "openai",
+        "apiKey": "",
+        "pexelsApiKey": ""
+    },
+    "searchConsole": {
+        "verificationTag": "",
+        "siteUrl": "https://esquadriasaluminiorp.com.br",
+        "serviceAccountJson": ""
+    },
+    "affiliates": {
+        "enabled": false,
+        "amazonTag": "",
+        "defaultButtonText": "Ver oferta",
+        "buttonColor": "#0057c2",
+        "showPrices": false,
+        "showRatings": false,
+        "showProscons": false,
+        "showBadges": false,
+        "disclaimer": "",
+        "showDisclaimer": false
+    },
+    "emailList": {
+        "brevoApiKey": "",
+        "brevoListId": "",
+        "popup": {
+            "enabled": false,
+            "headline": "Receba novidades",
+            "subheadline": "Cadastre-se para receber atualizacoes.",
+            "triggerType": "scroll",
+            "triggerValue": 20,
+            "showOnce": false
+        },
+        "sidebar": {
+            "enabled": false,
+            "headline": "Newsletter",
+            "subheadline": "Receba atualizacoes."
+        },
+        "inline": {
+            "enabled": false,
+            "headline": "Gostando do conteudo?",
+            "subheadline": "Receba atualizacoes por e-mail.",
+            "position": 3
+        },
+        "sequences": []
+    },
+    "googleTag": {
+        "tags": []
+    }
+}

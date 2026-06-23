@@ -1,0 +1,271 @@
+---
+import { readData } from '../lib/readData';
+
+type FaqItem = { question: string; answer: string };
+type ContentSection = { title: string; text: string };
+type ServiceDetail = {
+  heroTitle?: string;
+  heroSubtitle?: string;
+  heroImage?: string;
+  contentTitle?: string;
+  introParagraphs?: string[];
+  sections?: ContentSection[];
+  faqTitle?: string;
+  faqItems?: FaqItem[];
+  aboutTitle?: string;
+  aboutParagraphs?: string[];
+  aboutImage?: string;
+  benefits?: string[];
+};
+type ServiceItem = {
+  slug: string;
+  enabled?: boolean;
+  title: string;
+  text: string;
+  image?: string;
+  imageAlt?: string;
+  detail?: ServiceDetail;
+};
+
+const { service, allServices = [], page = {} } = Astro.props as {
+  service: ServiceItem;
+  allServices: ServiceItem[];
+  page: any;
+};
+
+const site = readData('siteConfig.json') || {};
+const contactInfo = page.contactInfo || {};
+const cta = page.cta || {};
+const detail = service.detail || {};
+const phoneDigits = String(contactInfo.phoneDigits || site.contact?.whatsapp || site.contact?.phone || '').replace(/\D/g, '');
+const message = contactInfo.whatsappMessage || `Olá! Gostaria de solicitar um orçamento para ${service.title}.`;
+const whatsappHref = `https://wa.me/${phoneDigits}?text=${encodeURIComponent(message)}`;
+const city = contactInfo.city || 'Ribeirão Preto';
+const heroTitle = detail.heroTitle || `${service.title} em ${city}`;
+const heroSubtitle = detail.heroSubtitle || service.text;
+const heroImage = detail.heroImage || service.image || '/images/esquadrias-hero.png';
+const contentTitle = detail.contentTitle || `${service.title} com qualidade e agilidade`;
+const introParagraphs = detail.introParagraphs?.length
+  ? detail.introParagraphs
+  : [
+      `Se você procura ${service.title.toLowerCase()} em ${city}, a Esquadrias Aluminio RP entrega soluções sob medida para residências, comércios e empreendimentos.`,
+      'Trabalhamos com matéria-prima de qualidade, fabricação cuidadosa e instalação profissional para garantir beleza, segurança e durabilidade.',
+    ];
+const sections = detail.sections?.length
+  ? detail.sections
+  : [
+      {
+        title: `O que é ${service.title.toLowerCase()}`,
+        text: `${service.title} é uma solução versátil para projetos que precisam unir acabamento, resistência e baixa manutenção. Cada peça é produzida conforme as medidas e necessidades do ambiente.`,
+      },
+      {
+        title: `Quanto custa ${service.title.toLowerCase()} em ${city}`,
+        text: 'O valor depende das dimensões, linha de alumínio, tipo de vidro, acabamento e complexidade da instalação. Envie seu projeto ou medidas para receber um orçamento personalizado.',
+      },
+    ];
+const faqItems = detail.faqItems?.length
+  ? detail.faqItems
+  : [
+      { question: 'Como funciona o processo de instalação?', answer: 'Após a medição e aprovação do orçamento, fabricamos as peças sob medida e agendamos a instalação com equipe especializada.' },
+      { question: `Qual o preço de ${service.title.toLowerCase()}?`, answer: 'O preço varia conforme medidas, materiais e acabamento. Solicite uma avaliação personalizada pelo WhatsApp.' },
+      { question: `Vocês atendem ${city} e região?`, answer: `Sim. Atendemos projetos em ${city} e cidades próximas, conforme disponibilidade.` },
+      { question: 'O serviço possui garantia?', answer: 'As condições de garantia são apresentadas no orçamento conforme os materiais e serviços contratados.' },
+    ];
+const aboutParagraphs = detail.aboutParagraphs?.length
+  ? detail.aboutParagraphs
+  : [
+      'A Esquadrias Aluminio RP desenvolve soluções sob medida para obras residenciais e comerciais.',
+      'Nosso trabalho combina atendimento próximo, fabricação precisa e instalação cuidadosa do início ao fim.',
+    ];
+const benefits = detail.benefits?.length
+  ? detail.benefits
+  : ['Projetos sob medida', 'Instalação profissional', 'Acabamento de qualidade', 'Equipe especializada'];
+const activeServices = allServices.filter((item) => item.enabled !== false);
+---
+
+<section class="service-hero">
+  <img src={heroImage} alt={service.imageAlt || heroTitle} />
+  <div class="service-hero-overlay"></div>
+  <div class="container service-hero-inner">
+    <div>
+      <h1>{heroTitle}</h1>
+      <p>{heroSubtitle}</p>
+      <a href={whatsappHref} target="_blank" rel="noopener noreferrer">Entrar em contato</a>
+    </div>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="container content-grid">
+    <article class="service-content">
+      <h2>{contentTitle}</h2>
+      {introParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+      {sections.map((section) => (
+        <section>
+          <h2>{section.title}</h2>
+          {String(section.text || '').split(/\n\s*\n/).filter(Boolean).map((paragraph) => <p>{paragraph}</p>)}
+        </section>
+      ))}
+    </article>
+
+    <aside class="service-menu">
+      <h2>Menu de serviços</h2>
+      <nav>
+        {activeServices.map((item) => (
+          <a class:list={{ active: item.slug === service.slug }} href={`/${item.slug}`}>{item.title}</a>
+        ))}
+      </nav>
+    </aside>
+  </div>
+</section>
+
+<section class="detail-cta">
+  <div class="container cta-box">
+    <div class="cta-mark">RP</div>
+    <div>
+      <span>{cta.label || 'Esquadrias Aluminio RP'}</span>
+      <h2>{cta.title || 'Solicite um orçamento pelo WhatsApp'}</h2>
+      <p>{cta.text || 'Seu projeto executado com qualidade e precisão.'}</p>
+    </div>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer">{cta.buttonText || 'Fale conosco'}</a>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="container faq-grid">
+    <div>
+      <span>Perguntas frequentes</span>
+      <h2>{detail.faqTitle || `Dúvidas comuns sobre ${service.title.toLowerCase()}`}</h2>
+    </div>
+    <div class="faq-list">
+      {faqItems.map((item) => (
+        <details>
+          <summary>{item.question}<b>+</b></summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="about-section">
+  <div class="container about-grid">
+    <img src={detail.aboutImage || '/images/esquadrias-instalacao.png'} alt="Equipe Esquadrias Aluminio RP" loading="lazy" />
+    <div>
+      <h2>{detail.aboutTitle || 'Quem somos'}</h2>
+      {aboutParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+      <a href={whatsappHref} target="_blank" rel="noopener noreferrer">Entrar em contato</a>
+    </div>
+  </div>
+  <div class="container benefits">
+    {benefits.map((benefit, index) => (
+      <div><strong>{String(index + 1).padStart(2, '0')}</strong><span>{benefit}</span></div>
+    ))}
+  </div>
+</section>
+
+<section class="detail-cta bottom">
+  <div class="container cta-box">
+    <div class="cta-mark">RP</div>
+    <div>
+      <span>{cta.label || 'Esquadrias Aluminio RP'}</span>
+      <h2>{cta.title || 'Solicite um orçamento pelo WhatsApp'}</h2>
+      <p>{cta.text || 'Seu projeto executado com qualidade e precisão.'}</p>
+    </div>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer">{cta.buttonText || 'Fale conosco'}</a>
+  </div>
+</section>
+
+<style>
+  .service-hero {
+    position: relative;
+    min-height: 455px;
+    margin-top: var(--navbar-height);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--color-bg-dark);
+  }
+  .service-hero > img, .service-hero-overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .service-hero > img { object-fit: cover; }
+  .service-hero-overlay { background: linear-gradient(90deg, rgba(var(--color-dark-rgb),.88), rgba(var(--color-dark-rgb),.56) 55%, rgba(var(--color-dark-rgb),.16)); }
+  .service-hero-inner { position: relative; z-index: 1; }
+  .service-hero-inner > div { max-width: 660px; color: #fff; }
+  .service-hero h1 { color: #fff; font-size: clamp(2.7rem, 5vw, 4.2rem); line-height: 1.05; margin-bottom: 20px; }
+  .service-hero p { color: rgba(255,255,255,.86); font-size: 1.12rem; line-height: 1.6; }
+  .service-hero a, .about-section a {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    margin-top: 25px;
+    padding: 0 20px;
+    border-radius: 6px;
+    background: var(--color-accent);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .content-section { padding: 72px 0 80px; }
+  .content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 62px; align-items: start; max-width: 1000px; }
+  .service-content h2 { color: #262f3b; font-size: 2rem; line-height: 1.2; margin: 0 0 18px; }
+  .service-content section h2 { margin-top: 34px; }
+  .service-content p { color: #535d69; line-height: 1.75; margin-bottom: 18px; }
+  .service-menu { background: #f2f3f5; position: sticky; top: calc(var(--navbar-height) + 20px); }
+  .service-menu h2 { padding: 18px; background: #e5e7ea; color: #29313b; font-size: .9rem; text-transform: uppercase; }
+  .service-menu nav { display: grid; }
+  .service-menu a { padding: 13px 18px; color: #3f4853; font-size: .84rem; font-weight: 700; border-bottom: 1px solid #e2e4e7; }
+  .service-menu a:hover, .service-menu a.active { color: var(--color-primary); background: #fff; }
+  .detail-cta { padding: 40px 0 70px; }
+  .cta-box {
+    max-width: 940px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 24px;
+    align-items: center;
+    padding: 28px 34px;
+    border-radius: 7px;
+    background: linear-gradient(110deg, var(--color-primary-medium), var(--color-primary-light));
+    color: #fff;
+    box-shadow: 0 13px 30px rgba(var(--color-primary-rgb),.22);
+  }
+  .cta-mark { width: 58px; height: 58px; display: grid; place-items: center; border: 3px solid #fff; transform: rotate(45deg); font-weight: 900; }
+  .cta-box span { color: var(--color-primary-lighter); font-size: .73rem; font-weight: 800; text-transform: uppercase; }
+  .cta-box h2 { color: #fff; font-size: 1.75rem; margin: 2px 0; }
+  .cta-box p { color: rgba(255,255,255,.74); font-size: .82rem; }
+  .cta-box > a { min-height: 43px; display: inline-flex; align-items: center; padding: 0 18px; border-radius: 5px; background: var(--color-accent); color: #fff; font-size: .76rem; font-weight: 900; text-transform: uppercase; }
+  .faq-section { padding: 35px 0 80px; }
+  .faq-grid { max-width: 940px; display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: start; }
+  .faq-grid > div:first-child > span { color: #7d8793; font-size: .74rem; text-transform: uppercase; }
+  .faq-grid h2 { color: #29313b; font-size: 2.15rem; margin-top: 5px; }
+  .faq-list { display: grid; gap: 10px; }
+  .faq-list details { border-radius: 7px; background: #eff0f2; }
+  .faq-list summary { display: flex; justify-content: space-between; gap: 15px; padding: 15px 18px; cursor: pointer; color: #303945; font-size: .88rem; font-weight: 800; list-style: none; }
+  .faq-list summary b { color: var(--color-primary-light); }
+  .faq-list p { padding: 0 18px 16px; color: #606b78; font-size: .88rem; line-height: 1.6; }
+  .about-section { padding: 60px 0 80px; }
+  .about-grid { max-width: 940px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 52px; align-items: center; }
+  .about-grid > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+  .about-grid h2 { color: #29313b; font-size: 2.1rem; margin-bottom: 15px; }
+  .about-grid p { color: #5d6773; line-height: 1.7; margin-bottom: 12px; }
+  .benefits { max-width: 940px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 60px; }
+  .benefits div { min-height: 115px; display: grid; place-items: center; align-content: center; gap: 8px; border: 1px solid #dfe4ea; border-radius: 8px; text-align: center; }
+  .benefits strong { color: var(--color-primary-light); font-size: 1.3rem; }
+  .benefits span { color: #303945; font-size: .85rem; font-weight: 800; }
+  .bottom { padding-bottom: 82px; border-top: 1px solid #edf0f4; padding-top: 72px; }
+  @media (max-width: 840px) {
+    .content-grid, .faq-grid, .about-grid { grid-template-columns: 1fr; }
+    .service-menu { position: static; }
+    .cta-box { grid-template-columns: auto 1fr; }
+    .cta-box > a { grid-column: 1 / -1; justify-self: center; }
+    .benefits { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .service-hero { min-height: 500px; align-items: end; padding-bottom: 55px; }
+    .service-hero-overlay { background: linear-gradient(0deg, rgba(var(--color-dark-rgb),.94), rgba(var(--color-dark-rgb),.34)); }
+    .content-section { padding: 58px 0; }
+    .cta-box { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+    .faq-section, .about-section { padding: 50px 0; }
+    .benefits { grid-template-columns: 1fr 1fr; }
+  }
+</style>

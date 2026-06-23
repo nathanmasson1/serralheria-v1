@@ -1,0 +1,114 @@
+{
+  "seo": {
+    "title": "Onde Atendemos | Serralheria em Sumaré",
+    "description": "Veja os bairros e regiões atendidas para serviços de serralheria em Sumaré - SP. Solicite atendimento pelo WhatsApp.",
+    "image": "/images/serralheria-em-sumare-sp.jpg"
+  },
+  "hero": {
+    "label": "Onde atendemos",
+    "title": "Serralheria em Sumaré",
+    "subtitle": "Atendemos bairros de Sumaré com serviços de serralheria de qualidade.",
+    "image": "/images/serralheria-em-sumare-sp.jpg",
+    "imageAlt": "Serralheria em Sumaré"
+  },
+  "intro": {
+    "paragraphs": [
+      "Estamos comprometidos em oferecer um atendimento ágil e eficiente para serviços de serralheria em Sumaré.",
+      "Nossa equipe está pronta para auxiliar na escolha e instalação de produtos metálicos, garantindo qualidade e durabilidade.",
+      "Trabalhamos com diversas opções de serviços em serralheria, sempre visando a satisfação do cliente."
+    ],
+    "closingText": "Entre em contato agora, informe seu bairro e solicite um orçamento para o seu serviço de serralheria.",
+    "closingLinkText": "Entre em contato",
+    "closingLinkHref": "#contato"
+  },
+  "areas": {
+    "title": "Bairros atendidos",
+    "items": [
+      {
+        "name": "Nova Veneza",
+        "description": "Atendemos Nova Veneza, Sumaré - SP com serviços de serralheria, incluindo fabricação de portões e reformas."
+      },
+      {
+        "name": "Matão",
+        "description": "Em Matão, Sumaré - SP, oferecemos serviços de serralheria como portões de garagem e estruturas metálicas."
+      },
+      {
+        "name": "Área Cura",
+        "description": "Na Área Cura, Sumaré - SP realizamos fabricação de grades e portões de aço com qualidade."
+      },
+      {
+        "name": "Jardim Maria Antônia",
+        "description": "Atendimento em Jardim Maria Antônia, Sumaré - SP com serviços de serralheria como portões basculantes."
+      },
+      {
+        "name": "Centro",
+        "description": "No Centro de Sumaré - SP, estamos prontos para atender suas necessidades em serralheria e reformas."
+      },
+      {
+        "name": "Picerno",
+        "description": "Picerno, Sumaré - SP recebe nossos serviços de fabricação de portões e coberturas de policarbonato."
+      },
+      {
+        "name": "Jardim Denadai",
+        "description": "Em Jardim Denadai, Sumaré - SP, oferecemos serviços de portões deslizantes e portões pivotantes."
+      },
+      {
+        "name": "Jardim Dall’Orto",
+        "description": "Atendemos Jardim Dall’Orto, Sumaré - SP com serviços de serralheria, incluindo toldos de policarbonato."
+      },
+      {
+        "name": "Parque Bandeirantes",
+        "description": "No Parque Bandeirantes, Sumaré - SP realizamos fabricação de porta de ferro e reformas de portões."
+      },
+      {
+        "name": "Jardim São Judas Tadeu",
+        "description": "Em Jardim São Judas Tadeu, Sumaré - SP temos soluções em serralheria para portões e grades."
+      },
+      {
+        "name": "Jardim Nova Veneza",
+        "description": "Atendemos Jardim Nova Veneza, Sumaré - SP com serviços completos de serralheria e fabricação de portões."
+      },
+      {
+        "name": "Parque Nova Veneza / Inocoop",
+        "description": "Serralheria em No Parque Nova Veneza / Inocoop, Sumaré - SP, oferecemos serviços de serralheria para todos os tipos de portões."
+      },
+      {
+        "name": "Jardim Basilicata",
+        "description": "Em Jardim Basilicata, Sumaré - SP, trabalhamos com estruturas metálicas e fabricação de grades."
+      },
+      {
+        "name": "Jardim Macarenko",
+        "description": "Atendimento em Jardim Macarenko, Sumaré - SP com serviços de serralheria como portões de garagem."
+      },
+      {
+        "name": "Jardim Bom Retiro",
+        "description": "No Jardim Bom Retiro, Sumaré - SP, realizamos fabricação de portões e reformas de estruturas metálicas."
+      }
+    ]
+  },
+  "disk": {
+    "iconText": "SS",
+    "label": "Atendimento",
+    "title": "Solicite seu orçamento.",
+    "text": "Chame no WhatsApp, informe seu bairro e receba orientação para serviços de serralheria.",
+    "buttonText": "Fale Conosco",
+    "buttonHref": "https://wa.me/55199999999999?text=Ola!%20Quero%20solicitar%20um%20orcamento%20para%20Serralheria.",
+    "phone": "(19) 99999-9999"
+  },
+  "contact": {
+    "image": "/images/serralheria-em-sumare-sp.jpg",
+    "imageAlt": "Contato para serralheria em Sumaré",
+    "label": "Entre em contato",
+    "title": "Quer saber mais sobre nossos serviços de serralheria?",
+    "paragraphs": [
+      "Seja para tirar dúvidas, solicitar um serviço ou obter informações, nossa equipe está pronta para ajudar.",
+      "Entre em contato pelo WhatsApp, telefone ou email e conte o que você precisa para o seu serviço de serralheria."
+    ],
+    "emailLabel": "Email",
+    "emailText": "Fale com a nossa equipe através do nosso email.",
+    "email": "contato@serralheriaemsumare.com.br",
+    "emailNote": "Responderemos o mais rápido possível.",
+    "phoneLabel": "Telefone",
+    "phone": "(19) 99999-9999"
+  }
+}

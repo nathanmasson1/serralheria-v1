@@ -1,0 +1,171 @@
+{
+  "seo": {
+    "title": "Serralheria em Sumaré - SP",
+    "description": "Serviços de serralheria em Sumaré - SP: soluções personalizadas para suas necessidades. Solicite seu orçamento.",
+    "image": "/images/serralheria-em-sumare-sp-social.jpg"
+  },
+  "contactInfo": {
+    "whatsappMessage": "Olá! Gostaria de solicitar um orçamento para serviços de serralheria.",
+    "city": "Sumaré",
+    "region": "SP"
+  },
+  "hero": {
+    "label": "Serviços de serralheria em Sumaré e região",
+    "title": "Procurando por serralheria em Sumaré?",
+    "subtitle": "Soluções personalizadas e de qualidade para suas necessidades. Estamos prontos para atender você.",
+    "image": "/images/serralheria-em-sumare-sp.jpg",
+    "imageAlt": "Serviços de Serralheria em execução",
+    "buttonText": "Solicitar orçamento",
+    "whatsappMessage": "Olá! Gostaria de solicitar um orçamento para serviços de serralheria.",
+    "badges": []
+  },
+  "services": {
+    "label": "Nossas soluções",
+    "title": "Serviços",
+    "subtitle": "Oferecemos diversas opções de serralheria para atender suas necessidades.",
+    "buttonText": "Saiba mais",
+    "moreButtonText": "Ver Mais Serviços"
+  },
+  "ctaTop": {
+    "iconText": "SS",
+    "label": "Serralheria em Sumaré",
+    "title": "Sua obra merece o melhor em serralheria.",
+    "text": "Entre em contato e receba uma avaliação personalizada.",
+    "buttonText": "Pedir orçamento"
+  },
+  "about": {
+    "label": "Quem somos",
+    "title": "Qualidade e comprometimento em cada projeto",
+    "image": "/images/serralheiro-em-sumare-trabalhando.jpg",
+    "imageAlt": "Equipe de serralheria pronta para atender",
+    "experienceTitle": "Excelência",
+    "experienceText": "na entrega de soluções",
+    "paragraphs": [
+      "A Serralheria em Sumaré oferece serviços de alta qualidade em Sumaré e região.",
+      "Contamos com uma equipe especializada e materiais de primeira linha para garantir a satisfação dos nossos clientes."
+    ],
+    "bullets": [
+      "Atendimento personalizado",
+      "Soluções para residências e empresas",
+      "Preços justos e transparência na negociação"
+    ],
+    "buttonText": "Conhecer nossas soluções"
+  },
+  "reviews": {
+    "label": "Avaliações",
+    "title": "O que nossos clientes dizem sobre a Serralheria em Sumaré",
+    "subtitle": "Depoimentos de clientes que confiaram em nossos serviços.",
+    "ratingTitle": "EXCELENTE",
+    "aggregateRating": 5,
+    "reviewCount": 8,
+    "reviewCountPrefix": "Com base em",
+    "reviewCountSuffix": "avaliações",
+    "platformName": "Google",
+    "platformUrl": "",
+    "items": [
+      {
+        "name": "Carlos Silva",
+        "role": "2 semanas atrás",
+        "photo": "/images/carlos.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Excelente atendimento e qualidade nas estruturas metálicas. Meu projeto foi executado com precisão."
+      },
+      {
+        "name": "Sasha Paula",
+        "role": "1 mês atrás",
+        "photo": "/images/sasha.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "A equipe foi muito profissional e o resultado final superou minhas expectativas. Recomendo!"
+      },
+      {
+        "name": "Wesley Eduardo",
+        "role": "8 meses atrás",
+        "photo": "/images/wesley.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Fiquei satisfeito com a agilidade e a qualidade do serviço prestado. Ótima experiência."
+      },
+      {
+        "name": "Bia Mendes",
+        "role": "3 meses atrás",
+        "photo": "/images/bia.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Serviço de alta qualidade. O atendimento foi excepcional e entregaram dentro do prazo."
+      },
+      {
+        "name": "Fernando Lima",
+        "role": "7 meses atrás",
+        "photo": "/images/fernando.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "A instalação das estruturas metálicas foi rápida e eficiente. Estou muito satisfeito com o resultado."
+      },
+      {
+        "name": "Mariana Costa",
+        "role": "2 meses atrás",
+        "photo": "/images/mariana.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Os profissionais são extremamente competentes. Recomendo a Serralheria em Sumaré sem dúvidas!"
+      },
+      {
+        "name": "Roberta Almeida",
+        "role": "3 meses atrás",
+        "photo": "/images/roberta.jpg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Ótimo serviço, com produtos de qualidade e atendimento rápido. Estou muito satisfeito."
+      },
+      {
+        "name": "Fernanda Lima",
+        "role": "2 anos atrás",
+        "photo": "/images/home-reviews-items-7-photo-1781649877256-avatar-2.svg",
+        "rating": 5,
+        "reviewUrl": "",
+        "text": "Fiquei impressionada com a eficiência da equipe. As estruturas metálicas ficaram perfeitas!"
+      }
+    ]
+  },
+  "blog": {
+    "label": "Blog",
+    "title": "Novidades e dicas",
+    "subtitle": "Acompanhe os últimos conteúdos publicados no blog.",
+    "buttonText": "Ver todas as novidades",
+    "buttonHref": "https://cacambasemribeiraopreto.com.br/blog",
+    "emptyTitle": "Nenhuma novidade publicada ainda",
+    "emptyText": "Quando houver posts publicados, eles aparecerão aqui automaticamente."
+  },
+  "faq": {
+    "label": "Perguntas frequentes",
+    "title": "Dúvidas comuns sobre serviços de serralheria",
+    "subtitle": "Informações rápidas para ajudar você a entender nossos serviços.",
+    "items": [
+      {
+        "question": "Quais tipos de serviços de serralheria vocês oferecem?",
+        "answer": "Oferecemos fabricação de portões, portas de aço e de enrolar, grades, e estruturas metálicas em geral."
+      },
+      {
+        "question": "Qual é o prazo de entrega dos serviços?",
+        "answer": "O prazo de entrega varia conforme o projeto, mas geralmente é de 15 a 30 dias úteis após a confirmação do pedido."
+      },
+      {
+        "question": "Como solicitar um orçamento?",
+        "answer": "Você pode entrar em contato pelo telefone ou WhatsApp e fornecer as informações do seu projeto para um orçamento personalizado."
+      },
+      {
+        "question": "Quais são as formas de pagamento?",
+        "answer": "Aceitamos pagamentos em dinheiro, cartões de crédito e débito, além de transferências bancárias."
+      }
+    ]
+  },
+  "ctaBottom": {
+    "iconText": "SS",
+    "label": "Atendimento em Sumaré e região",
+    "title": "Precisando de serviços de serralheria?",
+    "text": "Entre em contato agora mesmo pelo WhatsApp.",
+    "buttonText": "Fale conosco"
+  }
+}

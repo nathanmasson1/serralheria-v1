@@ -1,0 +1,92 @@
+---
+import { readData } from '../lib/readData';
+
+const site = readData('siteConfig.json') || {};
+const footer = readData('footer.json') || {};
+const phone = site.contact?.phone || '(16) 99999-9999';
+const whatsappDigits = String(site.contact?.whatsapp || phone).replace(/\D/g, '');
+const year = new Date().getFullYear();
+
+const logo = site.footerLogo || footer.logo || '/uploads/serralheria-em-sumare-footer-logo.svg';
+const logoAlt = site.name || footer.logoAlt || 'Esquadrias Aluminio RP';
+const about = footer.about || 'Esquadrias de aluminio sob medida, com qualidade, precisao e acabamento para valorizar seu projeto.';
+const columns = Array.isArray(footer.columns) ? footer.columns : [];
+const nap = footer.nap || {};
+const social = Array.isArray(footer.social) ? footer.social : [];
+const copyright = String(footer.copyright || '© {year} Esquadrias Aluminio RP. Todos os direitos reservados.').replace('{year}', String(year));
+
+function digits(value: string) {
+  return String(value || '').replace(/\D/g, '');
+}
+
+function phoneHref(value: string) {
+  const onlyDigits = digits(value);
+  return onlyDigits ? `tel:${onlyDigits.startsWith('55') ? onlyDigits : `55${onlyDigits}`}` : '#';
+}
+
+function whatsappHref(value: string) {
+  const onlyDigits = digits(value || whatsappDigits);
+  return onlyDigits ? `https://wa.me/${onlyDigits.startsWith('55') ? onlyDigits : `55${onlyDigits}`}` : '#';
+}
+---
+
+<footer>
+  <div class="container footer-grid">
+    <div class="brand">
+      <img src={logo} alt={logoAlt} />
+      <p>{about}</p>
+      {social.length > 0 && (
+        <div class="social-links">
+          {social.map((item: any) => (
+            <a href={item.href} target="_blank" rel="nofollow noopener noreferrer" aria-label={item.label} title={item.label}>
+              {item.icon ? <span set:html={item.icon} /> : <span>{String(item.label || '').slice(0, 1)}</span>}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+
+    {columns.map((column: any) => (
+      <div>
+        <p class="footer-heading">{column.heading}</p>
+        {(column.links || []).map((link: any) => (
+          <a href={link.href}>{link.label}</a>
+        ))}
+      </div>
+    ))}
+
+    <div class="footer-nap">
+      <p class="footer-heading">{nap.heading || 'Contato'}</p>
+      {nap.name && <strong>{nap.name}</strong>}
+      {nap.address && <address>{nap.address}</address>}
+      {(nap.phones || []).map((phoneItem: string) => (
+        <a href={phoneHref(phoneItem)}>{phoneItem}</a>
+      ))}
+      {nap.whatsapp && <a href={whatsappHref(nap.whatsapp)} target="_blank" rel="noopener noreferrer">WhatsApp: {nap.whatsapp}</a>}
+      {nap.email && <a href={`mailto:${nap.email}`}>{nap.email}</a>}
+    </div>
+  </div>
+  <div class="copyright">{copyright}</div>
+  {footer.disclaimer && <div class="disclaimer">{footer.disclaimer}</div>}
+</footer>
+
+<style>
+  footer { background: var(--color-bg-dark); color: #fff; padding-top: 68px; }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr .8fr; gap: 55px; padding-bottom: 58px; }
+  .brand img { width: 245px; margin-bottom: 22px; }
+  .brand p { max-width: 310px; color: #9ba8ba; font-size: .9rem; line-height: 1.7; }
+  .social-links { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+  .social-links a { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; background: rgba(255,255,255,.06); color: #fff; transition: .2s ease; }
+  .social-links a:hover { background: var(--color-primary); border-color: var(--color-primary); transform: translateY(-2px); }
+  .social-links span, .social-links :global(svg) { width: 18px; height: 18px; display: block; }
+  .footer-heading { color: #fff; font-size: .86rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 22px; }
+  .footer-grid > div:not(.brand) { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+  a, span { color: #aeb9c8; font-size: .84rem; }
+  a:hover { color: #fff; }
+  .footer-nap strong { color: #fff; font-size: .88rem; }
+  .footer-nap address { color: #aeb9c8; font-size: .84rem; font-style: normal !important; line-height: 1.65; }
+  .copyright { text-align: center; color: #7e8998; background: var(--color-bg-dark-card); padding: 18px; font-size: .75rem; }
+  .disclaimer { text-align: center; color: #7e8998; background: var(--color-bg-dark-card); border-top: 1px solid rgba(255,255,255,.05); padding: 0 18px 18px; font-size: .75rem; }
+  @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; gap: 35px; } }
+</style>

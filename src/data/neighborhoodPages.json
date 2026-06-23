@@ -1,0 +1,49 @@
+{
+    "pages": {
+        "nova-veneza": {
+            "title": "Serralheria em Nova Veneza, Sumaré - SP"
+        },
+        "matao": {
+            "title": "Serralheria em Matão, Sumaré - SP"
+        },
+        "area-cura": {
+            "title": "Serralheria em Área Cura, Sumaré - SP"
+        },
+        "jardim-maria-antonia": {
+            "title": "Serralheria em Jardim Maria Antônia, Sumaré - SP"
+        },
+        "centro": {
+            "title": "Serralheria em Centro, Sumaré - SP"
+        },
+        "picerno": {
+            "title": "Serralheria em Picerno, Sumaré - SP"
+        },
+        "jardim-denadai": {
+            "title": "Serralheria em Jardim Denadai, Sumaré - SP"
+        },
+        "jardim-dall-orto": {
+            "title": "Serralheria em Jardim Dall’Orto, Sumaré - SP"
+        },
+        "parque-bandeirantes": {
+            "title": "Serralheria em Parque Bandeirantes, Sumaré - SP"
+        },
+        "jardim-sao-judas-tadeu": {
+            "title": "Serralheria em Jardim São Judas Tadeu, Sumaré - SP"
+        },
+        "jardim-nova-veneza": {
+            "title": "Serralheria em Jardim Nova Veneza, Sumaré - SP"
+        },
+        "parque-nova-veneza-inocoop": {
+            "title": "Parque Nova Veneza / Inocoop, Sumaré - SP"
+        },
+        "jardim-basilicata": {
+            "title": "Serralheria em Jardim Basilicata, Sumaré - SP"
+        },
+        "jardim-macarenko": {
+            "title": "Serralheria em Jardim Macarenko, Sumaré - SP"
+        },
+        "jardim-bom-retiro": {
+            "title": "Serralheria em Jardim Bom Retiro, Sumaré - SP"
+        }
+    }
+}
